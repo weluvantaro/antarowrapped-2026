@@ -12,7 +12,7 @@ const moments = Array.from({ length: TOTAL_MOMENTS }, (_, i) => {
 });
 
 let userName = "";
-let selectedEmoji = "🐘";
+let selectedEmoji = "🦕";
 let queue = [];
 let currentChamp = null;
 let currentChallenger = null;
